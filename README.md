@@ -66,10 +66,3 @@ mobile-money-liquidity-stress-prediction/
 ├── notebook.ipynb                        # Full EDA, feature engineering, CV modeling & analysis
 ├── liquidity_stress_predictions.csv      # Final 30,000 test set risk probabilities & labels
 └── README.md                             # Project overview, methodology & business takeaways
-
-## 7. Tech Stack
-Language: Python 3
-
-Data Manipulation & Visualization: pandas, numpy, matplotlib, seaborn
-Machine Learning & Validation: scikit-learn (StratifiedKFold, OneHotEncoder, MinMaxScaler, HistGradientBoostingClassifier, RandomForestClassifier, GradientBoostingClassifier, LogisticRegression)
-
